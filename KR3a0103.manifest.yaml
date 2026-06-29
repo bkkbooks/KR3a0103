@@ -1,0 +1,62 @@
+canonical_identifier: bkk:krp/KR3a0103/v1
+canonical_location: https://kanripo.org/bkk/KR3a0103/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 聖祖仁皇帝庭訓格言
+  date: '2015-08-24 23:01:22.993386'
+  source:
+    repository: kanripo
+    path: KR3a0103
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR3a0103_000.yaml, hash: 'sha256:91b7f053bc04cf62d917fcc2d098cb0eaddc07aa86bd98d6ba4dfd350d716fda'}
+  - {seq: 1, filename: KR3a0103_001.yaml, hash: 'sha256:a2c654034aacb410e7224b23e617f57612390e7b3741c4873b40c61f90cc5239'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3a0103_000.markers.yaml, hash: 'sha256:c5e63f3f8b76f3b126584e1df95243a4ba330670b4f5a76127bdee27bf8c9166'}
+  - {seq: 1, role: markers, filename: assets/KR3a0103_001.markers.yaml, hash: 'sha256:750d5beb0a361e8ae5671468e12cacb8ebd91f3b9bdf05ae511cad80f7171e8c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3a0103_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 572
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3a0103_WYG_000-4a
+    span:
+    - body
+    - 572
+    - 850
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3a0103_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 27423
+  label: 聖祖仁皇帝庭訓格言
+  type: section
+  level: 1
+hash: sha256:cfe372bd0590e9ddf4c95b0021d3f5f54e1a43436adbe6a679386b361e67f4b6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
