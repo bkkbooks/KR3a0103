@@ -20,11 +20,11 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR3a0103_000.yaml, hash: 'sha256:91b7f053bc04cf62d917fcc2d098cb0eaddc07aa86bd98d6ba4dfd350d716fda'}
-  - {seq: 1, filename: KR3a0103_001.yaml, hash: 'sha256:a2c654034aacb410e7224b23e617f57612390e7b3741c4873b40c61f90cc5239'}
+  - {seq: 0, filename: KR3a0103_000.yaml, hash: 'sha256:8f00042cba27b8723a75b359b78a074d24392a3b154925dcf180efceec572971'}
+  - {seq: 1, filename: KR3a0103_001.yaml, hash: 'sha256:9ff31e6ba1c799d422719e9d6f399d53d9bd7022ee6789c7ed10ecdef3f90cd7'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3a0103_000.markers.yaml, hash: 'sha256:c5e63f3f8b76f3b126584e1df95243a4ba330670b4f5a76127bdee27bf8c9166'}
-  - {seq: 1, role: markers, filename: assets/KR3a0103_001.markers.yaml, hash: 'sha256:750d5beb0a361e8ae5671468e12cacb8ebd91f3b9bdf05ae511cad80f7171e8c'}
+  - {seq: 0, role: markers, filename: assets/KR3a0103_000.markers.yaml, hash: 'sha256:715b67d69135179f7c3252dd4964ba0e1937be0b5337f6b32bf218c123861628'}
+  - {seq: 1, role: markers, filename: assets/KR3a0103_001.markers.yaml, hash: 'sha256:b29f6a4e057c3dfd7384460a3d31160e317591c9bb9faf4af8a1218a92469ccc'}
 table_of_contents:
 - ref:
     seq: 0
@@ -56,7 +56,4 @@ table_of_contents:
   label: 聖祖仁皇帝庭訓格言
   type: section
   level: 1
-hash: sha256:cfe372bd0590e9ddf4c95b0021d3f5f54e1a43436adbe6a679386b361e67f4b6
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:3daddc6c84d34652d2abfc875e134d81205ff5784023949202b3c0aba1858c84
