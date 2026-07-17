@@ -23,7 +23,7 @@ assets:
   - {seq: 0, filename: KR3a0103_000.yaml, hash: 'sha256:2f3ab00d6b6ffed43bb9059a7044a0a42951c5a6430af4aa5098ee58cb9bb401'}
   - {seq: 1, filename: KR3a0103_001.yaml, hash: 'sha256:c0004ca37956ca38a2105ede93c6e6b58fc1a433844c5fe96cd329d6c9e62637'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3a0103_000.markers.yaml, hash: 'sha256:82ecbd303b24648c2b0a947cfd23fb42619f96654c3f75ec542c63d902fe2a03'}
+  - {seq: 0, role: markers, filename: assets/KR3a0103_000.markers.yaml, hash: 'sha256:87b44d523761cd7e3a08d6451a5c7acbac73aee3f973a92164b97f1bda2c2169'}
   - {seq: 1, role: markers, filename: assets/KR3a0103_001.markers.yaml, hash: 'sha256:dd449dcc7c01c88e4d83bfc748677ffd304ad8dae56551d7ec23124d68c45de2'}
 table_of_contents:
 - ref:
@@ -56,7 +56,7 @@ table_of_contents:
   label: 聖祖仁皇帝庭訓格言
   type: section
   level: 1
-hash: sha256:6a25f8d41efb40b84cc5aeab587a9bf54495c468b2b4be566e52aed427ebe0b3
+hash: sha256:e7dc77ca389c8fa7ba1d5b4fc58e2b98815a2fa001654c286d3b51e2f22ada5f
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
